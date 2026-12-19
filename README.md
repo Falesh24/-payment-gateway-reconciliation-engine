@@ -44,6 +44,7 @@ To eliminate manual triage bottlenecks and accelerate root-cause investigation, 
 • Automated Pattern Surfacing & Hypothesis Generation: Ingests live PostgreSQL reconciliation summaries and hourly LAG() drop anomalies to propose testable operational hypotheses (e.g., bank gateway timeouts vs. zero-MDR UPI under-settlements).
 • Automated Stakeholder & Nodal Bank Escalation Briefs: Generates ready-to-send escalation emails for high-risk partner bank operations teams alongside P1 merchant retention action items.
 • Schema-Grounded NL2SQL Prototype: Translates plain-English stakeholder questions into validated, read-only PostgreSQL queries grounded strictly in the vw_reconciled_transactions view schema.
+
 📄 Sample Generated Output: output/ai_ops_copilot_report.md
 
 5. Repository Structure
@@ -53,8 +54,8 @@ Download diagram SVG
 
 6. Dashboard & Control Room Previews
 
+### Tableau Public Executive Dashboard
+![Tableau Dashboard](<assets/tableau_dashboard_preview.png>)
 
-Tableau Public Executive Dashboard
-
-
-Excel Operations Control Room
+### Excel Operations Control Room
+![Excel Control Room](<assets/excel_control_room.png>)
