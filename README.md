@@ -45,7 +45,8 @@ To eliminate manual triage bottlenecks and accelerate root-cause investigation, 
 • Automated Stakeholder & Nodal Bank Escalation Briefs: Generates ready-to-send escalation emails for high-risk partner bank operations teams alongside P1 merchant retention action items.
 • Schema-Grounded NL2SQL Prototype: Translates plain-English stakeholder questions into validated, read-only PostgreSQL queries grounded strictly in the vw_reconciled_transactions view schema.
 
-📄 Sample Generated Output: output/ai_ops_copilot_report.md
+📄 **[View Sample Generated Output](output/ai_ops_copilot_report.md)**
+
 
 5. Repository Structure
 
